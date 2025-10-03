@@ -1,0 +1,92 @@
+[
+  {
+    "model": "foods.restaurant",
+    "pk": 1,
+    "fields": {
+      "name": "Burger Queen",
+      "image": "https://example.com/burgerqueen.jpg"
+    }
+  },
+  {
+    "model": "foods.restaurant",
+    "pk": 2,
+    "fields": {
+      "name": "Pizza Palace",
+      "image": "https://example.com/pizzapalace.jpg"
+    }
+  },
+  {
+    "model": "foods.restaurant",
+    "pk": 3,
+    "fields": {
+      "name": "Sushi Central",
+      "image": "https://example.com/sushicentral.jpg"
+    }
+  },
+  {
+    "model": "foods.food",
+    "pk": 1,
+    "fields": {
+      "name": "Cheese Burger",
+      "price": 5.99,
+      "description": "Juicy beef burger with cheese",
+      "restaurant": 1,
+      "image": "https://example.com/cheeseburger.jpg"
+    }
+  },
+  {
+    "model": "foods.food",
+    "pk": 2,
+    "fields": {
+      "name": "Veggie Burger",
+      "price": 4.99,
+      "description": "Delicious veggie patty with fresh veggies",
+      "restaurant": 1,
+      "image": "https://example.com/veggieburger.jpg"
+    }
+  },
+  {
+    "model": "foods.food",
+    "pk": 3,
+    "fields": {
+      "name": "Pepperoni Pizza",
+      "price": 8.99,
+      "description": "Classic pepperoni pizza with mozzarella",
+      "restaurant": 2,
+      "image": "https://example.com/pepperonipizza.jpg"
+    }
+  },
+  {
+    "model": "foods.food",
+    "pk": 4,
+    "fields": {
+      "name": "Margherita Pizza",
+      "price": 7.99,
+      "description": "Fresh tomato, basil, and mozzarella",
+      "restaurant": 2,
+      "image": "https://example.com/margheritapizza.jpg"
+    }
+  },
+  {
+    "model": "foods.food",
+    "pk": 5,
+    "fields": {
+      "name": "California Roll",
+      "price": 6.99,
+      "description": "Crab, avocado, cucumber",
+      "restaurant": 3,
+      "image": "https://example.com/californiaroll.jpg"
+    }
+  },
+  {
+    "model": "foods.food",
+    "pk": 6,
+    "fields": {
+      "name": "Salmon Nigiri",
+      "price": 4.99,
+      "description": "Fresh salmon over rice",
+      "restaurant": 3,
+      "image": "https://example.com/salmonnigiri.jpg"
+    }
+  }
+]

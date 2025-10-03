@@ -1,0 +1,19 @@
+.promo-carousel {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 10px;
+  background: #fffae6;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.promo-item {
+  min-width: 200px;
+  background: #ffd700;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+  color: #fff;
+}
