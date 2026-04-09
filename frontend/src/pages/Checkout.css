@@ -1,0 +1,24 @@
+.checkout-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.checkout-item {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.checkout-container button {
+  padding: 10px 20px;
+  margin-top: 15px;
+  background: #ff4500;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
